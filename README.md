@@ -2,9 +2,9 @@
 
 ## Overview
 
-This project is a sales analysis dashboard built using Python and Power BI.
+This project is an interactive sales dashboard built using Python and Power BI.
 
-I used Python for data cleaning and exploratory data analysis (EDA), and Power BI to create an interactive dashboard for visualizing sales trends and business insights.
+I used Python and pandas to analyze retail sales data and identify trends related to sales, profit, regions, categories, and customer segments. The insights were then visualized using Power BI dashboards and charts.
 
 ---
 
@@ -20,7 +20,7 @@ I used Python for data cleaning and exploratory data analysis (EDA), and Power B
 
 ## Dashboard Features
 
-* Total Sales, Profit, and Orders KPI cards
+* KPI cards for total sales, profit, and orders
 * Sales analysis by region
 * Monthly sales trend
 * Profit analysis by category
@@ -34,8 +34,8 @@ I used Python for data cleaning and exploratory data analysis (EDA), and Power B
 
 * West region had the highest sales.
 * Technology category generated the highest profit.
-* Furniture had high sales but lower profit.
-* Sales were highest during November and December.
+* Furniture had high sales but lower profit margins.
+* Sales peaked during November and December.
 
 ---
 
@@ -48,28 +48,11 @@ I used Python for data cleaning and exploratory data analysis (EDA), and Power B
 
 ---
 
-## Screenshots
-
-### Dashboard Preview
-
-(Add screenshot here)
-
-### Filtered Dashboard
-
-(Add screenshot here)
-
----
-
 ## What I Learned
 
-* Data cleaning using pandas
-* Basic EDA techniques
-* Creating charts and extracting insights
-* Building dashboards in Power BI
-* Using slicers and interactive visuals
+* Data analysis using pandas
+* Grouping and aggregating data
+* Creating visualizations and extracting insights
+* Building interactive dashboards in Power BI
+* Using slicers and filters for dashboard interaction
 
----
-
-## Author
-
-Awani Kulkarni
